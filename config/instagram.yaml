@@ -1,0 +1,72 @@
+# (graph.facebook.com, BISU token, scopes instagram_basic +
+# instagram_content_publish). Instagram Login is NOT offered for new
+# (IG_ACCESS_TOKEN etc.) — never in code, never in git, never in chat.
+login: unified
+api_version: v27.0
+# graph_host is the Instagram-Login default. It is NOT read on the
+# Unified path: UnifiedLoginProvider.graph_host is
+# https://graph.facebook.com (providers/instagram/unified.py) and no
+# Unified-path code reads config["graph_host"] — load_config only
+# carries it for the Instagram Login default (and tests asserting it).
+graph_host: https://graph.instagram.com
+scopes:
+  - instagram_business_basic
+  - instagram_business_content_publish
+insights_scope: instagram_business_manage_insights
+# Token refresh: Meta allows refresh only when the token is at least 24h
+# old; unrefreshed for 60 days it expires and re-login is required.
+# Refresh weekly, never wait until day 59.
+refresh_min_age_hours: 24
+refresh_interval_days: 7
+# Container polling: Meta recommends once per minute, max 5 minutes.
+poll_interval_s: 60
+poll_max_attempts: 5
+# Meta fetches the video from a time-limited authorized download URL
+# minted immediately before container creation (see
+# Flat keys only: load_config parses top-level `key: value` lines.
+# The bucket name comes from the B2_BUCKET_NAME environment variable
+# (which wins) or a `b2_bucket:` line here. There is deliberately no
+# `b2_bucket:` line below: an unconfigured bucket must fail loudly
+# at publish time (see providers/storage/b2.py resolve_bucket()),
+# and the literal placeholder `your-bucket-name` is rejected.
+b2_url_valid_seconds: 86400
+
+# --- Per-provider sections (M7, WS-B) -------------------------------------
+# `login:` above still selects the active provider (default instagram).
+# These sections document each provider's host / scopes / prerequisites.
+# NOTE on the keys below: graph.load_config() only parses top-level
+# `key: value` lines, so the inner keys here are deliberately prefixed
+# (provider_host, publish_scopes, ...) and never reuse a top-level key
+# name — a nested `scopes:` or `graph_host:` list would be misread by
+# that loader and corrupt the Instagram Login defaults above. The
+# authoritative values live in providers/instagram/unified.py and
+# providers/instagram/facebook.py (frozen contract); this file is
+# documentation + the `login:` selector, not a second source of truth.
+# No credentials in this file. Tokens live in .env (UNI_/FB_ keys).
+unified:
+  provider_host: https://graph.facebook.com
+  provider_api_version: v27.0
+  publish_scopes:
+    - instagram_basic
+    - instagram_content_publish
+  provider_insights_scope: instagram_manage_insights
+  token_prefix: UNI
+  # messaging & content on Instagram -> API setup with Unified login).
+  # Passed as UNI_CONFIG_ID env var or the provider constructor's
+  # config_id argument — construction does not require it.
+  config_id_env: UNI_CONFIG_ID
+  portfolio_required: true
+  page_required: false
+facebook:
+  # User / Page token, 60-day refreshable via fb_exchange_token.
+  # REQUIRES a linked Facebook Page.
+  provider_host: https://graph.facebook.com
+  provider_api_version: v27.0
+  publish_scopes:
+    - instagram_basic
+    - instagram_content_publish
+    - pages_read_engagement
+  provider_insights_scope: instagram_manage_insights
+  token_prefix: FB
+  portfolio_required: false
+  page_required: true

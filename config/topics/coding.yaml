@@ -1,0 +1,246 @@
+# Coding / programming domain. Same 5 tools, same demo templates,
+# described for learning to code only with generic, true capabilities.
+# {topic} is replaced with the topic minus the "5 AI tools for" prefix.
+domain: "coding"
+priority: 40
+angle: "5 AI tools for learning to code, Gen-Z Hinglish, whiteboard explainer"
+keywords:
+  - "code"
+  - "coding"
+  - "programming"
+  - "programmer"
+  - "programmers"
+  - "developer"
+  - "developers"
+  - "python"
+  - "javascript"
+  - "typescript"
+  - "software"
+  - "debug"
+  - "debugging"
+  - "learn to code"
+  - "learning to code"
+  - "app development"
+  - "development"
+tools:
+  - "ChatGPT"
+  - "Notion AI"
+  - "Grammarly"
+  - "Perplexity"
+  - "Otter"
+hashtags:
+  - "#AITools"
+  - "#Coding"
+  - "#LearnToCode"
+  - "#Programming"
+  - "#DevLife"
+caption_ask: "Save this for your coding journey."
+scenes:
+  - n: 1
+    bg: "yellow"
+    speaker: "student"
+    spose: "raise"
+    tpose: "nod"
+    sub:
+      - "Bhai, code seekhna ab mushkil nahi,"
+      - "smart practice hai!"
+    sub2_at: 1.7
+    est_dur: 3.8
+    demo:
+      template: "hook"
+      params:
+        strike_a: "Confusion"
+        strike_b: "BAND"
+        big_a: "SMART"
+        big_b: "coding"
+        on: "ON"
+        tag: "5 AI tools, {topic}"
+  - n: 2
+    bg: "yellow"
+    speaker: "student"
+    spose: "head"
+    tpose: "open"
+    sub:
+      - "Error pe error, samajh kuch nahi,"
+      - "aur tutorial dekh ke bhi stuck — relatable, right?"
+    sub2_at: 2.5
+    est_dur: 5.0
+    demo:
+      template: "stake"
+      params:
+        heading: "Error pe error"
+        alert: "Stuck!"
+        clock_label: "3:00 baje"
+        fried_label: "brain fried"
+  - n: 3
+    bg: "blue"
+    speaker: "teacher"
+    spose: "lean"
+    tpose: "point"
+    sub:
+      - "Chill. Ye 5 AI tools code seekhna"
+      - "kaafi easy kar denge."
+    sub2_at: 2.2
+    est_dur: 4.6
+    demo:
+      template: "promise"
+      params:
+        title: "5 TOOLS"
+        items:
+          - "1 ChatGPT"
+          - "2 Notion AI"
+          - "3 Grammarly"
+          - "4 Perplexity"
+          - "5 Otter"
+  - n: 4
+    bg: "blue"
+    speaker: "teacher"
+    spose: "nod"
+    tpose: "point"
+    tool: "ChatGPT"
+    sub:
+      - "ChatGPT — error poochho, simple mein,"
+      - "aur solution 5 minute mein ready."
+    sub2_at: 2.1
+    est_dur: 4.6
+    demo:
+      template: "chat_steps"
+      params:
+        title: "ChatGPT"
+        question:
+          - "Ye error kya hai,"
+          - "simple mein batao"
+        steps:
+          - "Step 1: error"
+          - "Step 2: samjho"
+          - "Step 3: fix ready!"
+        plant: true
+  - n: 5
+    bg: "blue"
+    speaker: "teacher"
+    spose: "nod"
+    tpose: "point"
+    tool: "Notion AI"
+    sub:
+      - "Notion AI — scattered code notes ko"
+      - "ek clean plan mein convert kar deta hai."
+    sub2_at: 2.8
+    est_dur: 6.3
+    demo:
+      template: "messy_clean"
+      params:
+        title: "Notion AI"
+        messy_label: "Messy notes"
+        clean_label: "Clean plan"
+        checklist:
+          - "Concepts"
+          - "Practice"
+          - "Projects"
+        ready: "Plan ready!"
+  - n: 6
+    bg: "blue"
+    speaker: "teacher"
+    spose: "nod"
+    tpose: "point"
+    tool: "Grammarly"
+    sub:
+      - "Grammarly — likhte time"
+      - "grammar aur spelling ki tension khatam."
+    sub3: "Send karne se pehle mistakes catch kar lo."
+    sub3_at: 5.2
+    sub2_at: 3.2
+    est_dur: 7.1
+    demo:
+      template: "corrections"
+      params:
+        title: "Grammarly"
+        wrong:
+          - "My project is very good."
+          - "I has wrote the code."
+        correct: "I have written the code."
+        note: "Mistakes catch kar lo"
+        ready: "Send-ready!"
+  - n: 7
+    bg: "blue"
+    speaker: "teacher"
+    spose: "nod"
+    tpose: "point"
+    tool: "Perplexity"
+    sub:
+      - "Perplexity — docs aur answers ke liye"
+      - "ghanton mat bhatko. Direct answer, sources ke saath."
+    sub2_at: 2.5
+    est_dur: 5.5
+    demo:
+      template: "search_sources"
+      params:
+        title: "Perplexity"
+        search_hint: "Question?  Search here"
+        answer:
+          - "Direct answer"
+          - "sources ke saath"
+        note: "No bhatko, direct answer!"
+  - n: 8
+    bg: "blue"
+    speaker: "teacher"
+    spose: "nod"
+    tpose: "point"
+    tool: "Otter"
+    sub:
+      - "Otter — mentor ki baat suno, likhna bhool jao."
+      - "Poori baat searchable notes ban jaati hai."
+    sub2_at: 2.7
+    est_dur: 5.9
+    demo:
+      template: "waves_search"
+      params:
+        title: "Otter"
+        listen_label: "Mentor suno..."
+        notes_label: "Notes ban gayi!"
+        note_lines:
+          - "Important tips"
+          - "Key concepts"
+          - "Doubt list"
+        search: "Search: coding doubts"
+        highlight: "Searchable notes!"
+  - n: 9
+    bg: "yellow"
+    speaker: "student"
+    spose: "tall"
+    tpose: "open"
+    sub:
+      - "Toh scene simple hai —"
+      - "zyaada ghante nahi, better tools chahiye."
+    sub2_at: 2.2
+    est_dur: 4.6
+    demo:
+      template: "payoff"
+      params:
+        heading: "Toh scene simple hai"
+        better_label: "Better tools"
+        tools:
+          - "GPT"
+          - "Notion"
+          - "Gram."
+          - "Perpl."
+          - "Otter"
+  - n: 10
+    bg: "yellow"
+    speaker: "student"
+    spose: "celebrate"
+    tpose: "celebrate"
+    sub:
+      - "Smart coding, zyaada tension nahi."
+      - "Ye reel save kar lo, next project ke liye."
+    sub2_at: 2.9
+    est_dur: 5.9
+    demo:
+      template: "cta"
+      params:
+        stamp: "SAVE THIS"
+        line1: "Smart coding,"
+        line2: "zyaada tension nahi."
+        tools_line:
+          - "5 tools: ChatGPT, Notion AI,"
+          - "Grammarly, Perplexity, Otter"
+        closing: "Next project ke liye!"

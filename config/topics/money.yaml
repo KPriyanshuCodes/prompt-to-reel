@@ -1,0 +1,252 @@
+# Money / personal-finance domain. Same 5 tools, same demo templates,
+# described for managing money only with generic, true capabilities.
+# {topic} is replaced with the topic minus the "5 AI tools for" prefix.
+domain: "money"
+priority: 50
+angle: "5 AI tools for managing money, Gen-Z Hinglish, whiteboard explainer"
+keywords:
+  - "money"
+  - "finance"
+  - "financial"
+  - "budget"
+  - "budgeting"
+  - "saving"
+  - "savings"
+  - "invest"
+  - "investing"
+  - "investment"
+  - "investments"
+  - "expense"
+  - "expenses"
+  - "salary"
+  - "wealth"
+  - "tax"
+  - "taxes"
+  - "trading"
+  - "debt"
+  - "banking"
+  - "bank"
+  - "save money"
+  - "personal finance"
+tools:
+  - "ChatGPT"
+  - "Notion AI"
+  - "Grammarly"
+  - "Perplexity"
+  - "Otter"
+hashtags:
+  - "#AITools"
+  - "#MoneyTips"
+  - "#PersonalFinance"
+  - "#SaveMoney"
+  - "#Budgeting"
+caption_ask: "Save this for your money plan."
+scenes:
+  - n: 1
+    bg: "yellow"
+    speaker: "student"
+    spose: "raise"
+    tpose: "nod"
+    sub:
+      - "Bhai, paise sambhalna ab tension nahi,"
+      - "smart planning hai!"
+    sub2_at: 1.7
+    est_dur: 3.8
+    demo:
+      template: "hook"
+      params:
+        strike_a: "Confusion"
+        strike_b: "BAND"
+        big_a: "SMART"
+        big_b: "money"
+        on: "ON"
+        tag: "5 AI tools, {topic}"
+  - n: 2
+    bg: "yellow"
+    speaker: "student"
+    spose: "head"
+    tpose: "open"
+    sub:
+      - "Salary aate hi khatam, bachat zero,"
+      - "aur kharcha ka hisaab nahi — relatable, right?"
+    sub2_at: 2.5
+    est_dur: 5.0
+    demo:
+      template: "stake"
+      params:
+        heading: "Bachat zero"
+        alert: "Kharcha zyada!"
+        clock_label: "3:00 baje"
+        fried_label: "brain fried"
+  - n: 3
+    bg: "blue"
+    speaker: "teacher"
+    spose: "lean"
+    tpose: "point"
+    sub:
+      - "Chill. Ye 5 AI tools paise sambhalna"
+      - "kaafi easy kar denge."
+    sub2_at: 2.2
+    est_dur: 4.6
+    demo:
+      template: "promise"
+      params:
+        title: "5 TOOLS"
+        items:
+          - "1 ChatGPT"
+          - "2 Notion AI"
+          - "3 Grammarly"
+          - "4 Perplexity"
+          - "5 Otter"
+  - n: 4
+    bg: "blue"
+    speaker: "teacher"
+    spose: "nod"
+    tpose: "point"
+    tool: "ChatGPT"
+    sub:
+      - "ChatGPT — poochho budget kaise banao,"
+      - "aur simple plan 5 minute mein ready."
+    sub2_at: 2.1
+    est_dur: 4.6
+    demo:
+      template: "chat_steps"
+      params:
+        title: "ChatGPT"
+        question:
+          - "Budget kaise banao,"
+          - "simple mein batao"
+        steps:
+          - "Step 1: sawaal"
+          - "Step 2: options"
+          - "Step 3: plan ready!"
+        plant: true
+  - n: 5
+    bg: "blue"
+    speaker: "teacher"
+    spose: "nod"
+    tpose: "point"
+    tool: "Notion AI"
+    sub:
+      - "Notion AI — scattered kharche ko"
+      - "ek clean budget mein convert kar deta hai."
+    sub2_at: 2.8
+    est_dur: 6.3
+    demo:
+      template: "messy_clean"
+      params:
+        title: "Notion AI"
+        messy_label: "Messy kharcha"
+        clean_label: "Clean budget"
+        checklist:
+          - "Kharcha"
+          - "Bachat"
+          - "Budget"
+        ready: "Budget ready!"
+  - n: 6
+    bg: "blue"
+    speaker: "teacher"
+    spose: "nod"
+    tpose: "point"
+    tool: "Grammarly"
+    sub:
+      - "Grammarly — likhte time"
+      - "grammar aur spelling ki tension khatam."
+    sub3: "Send karne se pehle mistakes catch kar lo."
+    sub3_at: 5.2
+    sub2_at: 3.2
+    est_dur: 7.1
+    demo:
+      template: "corrections"
+      params:
+        title: "Grammarly"
+        wrong:
+          - "My budget is very good."
+          - "I has went to bank."
+        correct: "I have gone to bank."
+        note: "Mistakes catch kar lo"
+        ready: "Send-ready!"
+  - n: 7
+    bg: "blue"
+    speaker: "teacher"
+    spose: "nod"
+    tpose: "point"
+    tool: "Perplexity"
+    sub:
+      - "Perplexity — saving aur investing ke liye"
+      - "ghanton mat bhatko. Direct answer, sources ke saath."
+    sub2_at: 2.5
+    est_dur: 5.5
+    demo:
+      template: "search_sources"
+      params:
+        title: "Perplexity"
+        search_hint: "Question?  Search here"
+        answer:
+          - "Direct answer"
+          - "sources ke saath"
+        note: "No bhatko, direct answer!"
+  - n: 8
+    bg: "blue"
+    speaker: "teacher"
+    spose: "nod"
+    tpose: "point"
+    tool: "Otter"
+    sub:
+      - "Otter — advisor ki baat suno, likhna bhool jao."
+      - "Poori baat searchable notes ban jaati hai."
+    sub2_at: 2.7
+    est_dur: 5.9
+    demo:
+      template: "waves_search"
+      params:
+        title: "Otter"
+        listen_label: "Advisor suno..."
+        notes_label: "Notes ban gayi!"
+        note_lines:
+          - "Important tips"
+          - "Saving ideas"
+          - "Key numbers"
+        search: "Search: saving tips"
+        highlight: "Searchable notes!"
+  - n: 9
+    bg: "yellow"
+    speaker: "student"
+    spose: "tall"
+    tpose: "open"
+    sub:
+      - "Toh scene simple hai —"
+      - "zyaada ghante nahi, better tools chahiye."
+    sub2_at: 2.2
+    est_dur: 4.6
+    demo:
+      template: "payoff"
+      params:
+        heading: "Toh scene simple hai"
+        better_label: "Better tools"
+        tools:
+          - "GPT"
+          - "Notion"
+          - "Gram."
+          - "Perpl."
+          - "Otter"
+  - n: 10
+    bg: "yellow"
+    speaker: "student"
+    spose: "celebrate"
+    tpose: "celebrate"
+    sub:
+      - "Smart money, zyaada tension nahi."
+      - "Ye reel save kar lo, next salary ke liye."
+    sub2_at: 2.9
+    est_dur: 5.9
+    demo:
+      template: "cta"
+      params:
+        stamp: "SAVE THIS"
+        line1: "Smart money,"
+        line2: "zyaada tension nahi."
+        tools_line:
+          - "5 tools: ChatGPT, Notion AI,"
+          - "Grammarly, Perplexity, Otter"
+        closing: "Next salary ke liye!"

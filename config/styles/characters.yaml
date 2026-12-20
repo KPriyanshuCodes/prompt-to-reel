@@ -1,0 +1,24 @@
+# Character library (M7, WS-A, §2.4).
+# Named characters with FIXED appearance definitions, reusable across
+# scenes and jobs. The student and teacher are the first two entries
+# (the original m2 characters, not copies of any reference). A
+# character's colours never change between scenes or jobs — the
+# pixel-similarity test (tests/test_styles.py) enforces it.
+# Voices are the locked Hinglish voices (Plucky Trombone / Attentive Key).
+student:
+  role: student
+  description: "Young student in a red hoodie and jeans."
+  skin: [242, 196, 155]
+  hoodie: [232, 68, 46]
+  hoodie_dark: [198, 52, 36]
+  jeans: [46, 92, 168]
+  voice: "Plucky Trombone"
+  voice_id: "avocado_v2:vd2_r82_rep5k_0710_v068_28k_g5k"
+teacher:
+  role: teacher
+  description: "Friendly mentor in a lab coat with glasses."
+  skin: [198, 138, 94]
+  coat: [245, 239, 224]
+  accent: [30, 138, 110]
+  voice: "Attentive Key"
+  voice_id: "avocado_v2:vd2_r82_rep5k_0736_v068_28k_g5k"

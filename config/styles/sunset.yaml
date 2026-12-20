@@ -1,0 +1,35 @@
+# Sunset style — the second style (M7, WS-A, §2.4).
+# Why this one: a warm evening palette for revision / evening-study
+# Reels — the same whiteboard layout, same characters, same motion,
+# only the background + floor colours change. It proves the style
+# system works (a style is data: palette only) without touching the
+# locked whiteboard look, and it gives a real second option for
+# Reels meant to feel like evening study rather than daytime class.
+# Characters, board layout, fonts, motion and caption voice are
+# identical to whiteboard.yaml on purpose.
+name: sunset
+description: "Same whiteboard explainer, warm sunset palette — coral + soft teal backgrounds for evening-study Reels."
+palette:
+  backgrounds:
+    yellow: [244, 164, 96]
+    blue: [146, 206, 190]
+  floor:
+    yellow: [214, 130, 70]
+    blue: [110, 170, 155]
+  board_fill: [255, 255, 255]
+  subtitle_bar: [20, 20, 20]
+  ink: [20, 20, 20]
+  accent_red: [232, 68, 46]
+  accent_green: [30, 138, 110]
+board:
+  frame: [60, 90, 1020, 1080]
+  radius: 28
+  outline_width: 10
+motion:
+  lead_s: 0.25
+  pause_s: 0.45
+  fps: 30
+characters:
+  - student
+  - teacher
+caption_voice: "Save this"

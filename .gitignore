@@ -1,0 +1,38 @@
+# Secrets — never commit.
+.env
+*.pem
+*.key
+
+# Python.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Derived state — state/ is rebuilt from the manifests with:
+#   python -m scripts.state backfill
+# Keeping it out of git avoids merge conflicts on a derived index.
+state/
+
+# Install state (written by scripts/install.py) — local only.
+.install.json
+
+# Packaged plugin staging tree — derived, never commit.
+dist/
+
+# Bootstrapper-fetched ffmpeg/ffprobe binaries
+# (scripts/fetch_ffmpeg.py -> .tools/ffmpeg/bin/). Large, platform
+# specific, re-fetchable — never commit, never package.
+.tools/
+
+# Generated Reels, downloaded fonts and voice models — never commit.
+output/
+assets/characters/*.ttf
+assets/voices/*.onnx
+assets/voices/*.bin
+assets/stock/*
+
+# Editor / OS.
+.DS_Store
+Thumbs.db

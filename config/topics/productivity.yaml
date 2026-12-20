@@ -1,0 +1,251 @@
+# Productivity / work domain. Same 5 tools, same demo templates,
+# described for getting work done only with generic, true capabilities.
+# {topic} is replaced with the topic minus the "5 AI tools for" prefix.
+domain: "productivity"
+priority: 70
+angle: "5 AI tools for productive work, Gen-Z Hinglish, whiteboard explainer"
+keywords:
+  - "productivity"
+  - "productive"
+  - "work"
+  - "working"
+  - "work from home"
+  - "office"
+  - "focus"
+  - "time management"
+  - "task"
+  - "tasks"
+  - "meeting"
+  - "meetings"
+  - "organise"
+  - "organize"
+  - "organised"
+  - "organized"
+  - "workflow"
+  - "schedule"
+  - "scheduling"
+  - "planning"
+  - "planner"
+  - "plan"
+tools:
+  - "ChatGPT"
+  - "Notion AI"
+  - "Grammarly"
+  - "Perplexity"
+  - "Otter"
+hashtags:
+  - "#AITools"
+  - "#Productivity"
+  - "#WorkSmart"
+  - "#TimeManagement"
+  - "#FocusTips"
+caption_ask: "Save this for your next workday."
+scenes:
+  - n: 1
+    bg: "yellow"
+    speaker: "student"
+    spose: "raise"
+    tpose: "nod"
+    sub:
+      - "Bhai, kaam karna ab tension nahi,"
+      - "smart planning hai!"
+    sub2_at: 1.7
+    est_dur: 3.8
+    demo:
+      template: "hook"
+      params:
+        strike_a: "Overload"
+        strike_b: "BAND"
+        big_a: "SMART"
+        big_b: "kaam"
+        on: "ON"
+        tag: "5 AI tools, {topic}"
+  - n: 2
+    bg: "yellow"
+    speaker: "student"
+    spose: "head"
+    tpose: "open"
+    sub:
+      - "Tasks ka dher, deadline kal,"
+      - "aur dimaag mein sirf panic — relatable, right?"
+    sub2_at: 2.5
+    est_dur: 5.0
+    demo:
+      template: "stake"
+      params:
+        heading: "Tasks ka dher"
+        alert: "Deadlines!"
+        clock_label: "3:00 baje"
+        fried_label: "brain fried"
+  - n: 3
+    bg: "blue"
+    speaker: "teacher"
+    spose: "lean"
+    tpose: "point"
+    sub:
+      - "Chill. Ye 5 AI tools kaam karna"
+      - "kaafi easy kar denge."
+    sub2_at: 2.2
+    est_dur: 4.6
+    demo:
+      template: "promise"
+      params:
+        title: "5 TOOLS"
+        items:
+          - "1 ChatGPT"
+          - "2 Notion AI"
+          - "3 Grammarly"
+          - "4 Perplexity"
+          - "5 Otter"
+  - n: 4
+    bg: "blue"
+    speaker: "teacher"
+    spose: "nod"
+    tpose: "point"
+    tool: "ChatGPT"
+    sub:
+      - "ChatGPT — bada kaam poochho, simple mein,"
+      - "aur steps 5 minute mein ready."
+    sub2_at: 2.1
+    est_dur: 4.6
+    demo:
+      template: "chat_steps"
+      params:
+        title: "ChatGPT"
+        question:
+          - "Bada kaam,"
+          - "simple steps mein"
+        steps:
+          - "Step 1: kaam"
+          - "Step 2: steps"
+          - "Step 3: plan ready!"
+        plant: true
+  - n: 5
+    bg: "blue"
+    speaker: "teacher"
+    spose: "nod"
+    tpose: "point"
+    tool: "Notion AI"
+    sub:
+      - "Notion AI — scattered tasks ko"
+      - "ek clean plan mein convert kar deta hai."
+    sub2_at: 2.8
+    est_dur: 6.3
+    demo:
+      template: "messy_clean"
+      params:
+        title: "Notion AI"
+        messy_label: "Messy tasks"
+        clean_label: "Clean plan"
+        checklist:
+          - "Tasks"
+          - "Priority"
+          - "Schedule"
+        ready: "Plan ready!"
+  - n: 6
+    bg: "blue"
+    speaker: "teacher"
+    spose: "nod"
+    tpose: "point"
+    tool: "Grammarly"
+    sub:
+      - "Grammarly — likhte time"
+      - "grammar aur spelling ki tension khatam."
+    sub3: "Send karne se pehle mistakes catch kar lo."
+    sub3_at: 5.2
+    sub2_at: 3.2
+    est_dur: 7.1
+    demo:
+      template: "corrections"
+      params:
+        title: "Grammarly"
+        wrong:
+          - "My report is very good."
+          - "I has went to office."
+        correct: "I have gone to office."
+        note: "Mistakes catch kar lo"
+        ready: "Send-ready!"
+  - n: 7
+    bg: "blue"
+    speaker: "teacher"
+    spose: "nod"
+    tpose: "point"
+    tool: "Perplexity"
+    sub:
+      - "Perplexity — research ke liye ghanton"
+      - "mat bhatko. Direct answer, sources ke saath."
+    sub2_at: 2.5
+    est_dur: 5.5
+    demo:
+      template: "search_sources"
+      params:
+        title: "Perplexity"
+        search_hint: "Question?  Search here"
+        answer:
+          - "Direct answer"
+          - "sources ke saath"
+        note: "No bhatko, direct answer!"
+  - n: 8
+    bg: "blue"
+    speaker: "teacher"
+    spose: "nod"
+    tpose: "point"
+    tool: "Otter"
+    sub:
+      - "Otter — meeting mein likhna bhool jao."
+      - "Poori meeting searchable notes ban jaati hai."
+    sub2_at: 2.7
+    est_dur: 5.9
+    demo:
+      template: "waves_search"
+      params:
+        title: "Otter"
+        listen_label: "Meeting suno..."
+        notes_label: "Notes ban gayi!"
+        note_lines:
+          - "Important points"
+          - "Action items"
+          - "Key ideas"
+        search: "Search: meeting notes"
+        highlight: "Searchable notes!"
+  - n: 9
+    bg: "yellow"
+    speaker: "student"
+    spose: "tall"
+    tpose: "open"
+    sub:
+      - "Toh scene simple hai —"
+      - "zyaada ghante nahi, better tools chahiye."
+    sub2_at: 2.2
+    est_dur: 4.6
+    demo:
+      template: "payoff"
+      params:
+        heading: "Toh scene simple hai"
+        better_label: "Better tools"
+        tools:
+          - "GPT"
+          - "Notion"
+          - "Gram."
+          - "Perpl."
+          - "Otter"
+  - n: 10
+    bg: "yellow"
+    speaker: "student"
+    spose: "celebrate"
+    tpose: "celebrate"
+    sub:
+      - "Smart kaam, zyaada mehnat nahi."
+      - "Ye reel save kar lo, next workday ke liye."
+    sub2_at: 2.9
+    est_dur: 5.9
+    demo:
+      template: "cta"
+      params:
+        stamp: "SAVE THIS"
+        line1: "Smart kaam,"
+        line2: "zyaada mehnat nahi."
+        tools_line:
+          - "5 tools: ChatGPT, Notion AI,"
+          - "Grammarly, Perplexity, Otter"
+        closing: "Next workday ke liye!"

@@ -1,0 +1,32 @@
+# Whiteboard style — the LOCKED default (M7, WS-A, §2.4).
+# This file is the whiteboard look as data: every value below is the
+# exact value the renderer used when it was hardcoded in
+# scripts/video/animated.py. Changing a value here changes the look
+# of every whiteboard Reel — do not tune it for speed or convenience.
+# New styles are new files in this directory, never a second renderer.
+name: whiteboard
+description: "Hand-drawn colourful 2D whiteboard explainer — pastel backgrounds, large framed whiteboard, original student + teacher."
+palette:
+  backgrounds:
+    yellow: [242, 194, 48]
+    blue: [168, 208, 240]
+  floor:
+    yellow: [217, 164, 28]
+    blue: [140, 180, 215]
+  board_fill: [255, 255, 255]
+  subtitle_bar: [20, 20, 20]
+  ink: [20, 20, 20]
+  accent_red: [232, 68, 46]
+  accent_green: [30, 138, 110]
+board:
+  frame: [60, 90, 1020, 1080]
+  radius: 28
+  outline_width: 10
+motion:
+  lead_s: 0.25
+  pause_s: 0.45
+  fps: 30
+characters:
+  - student
+  - teacher
+caption_voice: "Save this"

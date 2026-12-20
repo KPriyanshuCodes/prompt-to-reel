@@ -1,0 +1,278 @@
+# Students domain — the APPROVED M2 content, verbatim.
+# Sourced from output/jobs/m2-animated-ai-tools/STORYBOARD.md (the
+# approved storyboard) and full/caption.txt (the hand-authored caption).
+# Do not change the script lines, demo params, caption or hashtags:
+# this is the approved Reel ("5 AI Tools Every Student Needs in
+# 2026"). The only dynamic part is the hook tag, which keeps the old
+# {tag} placeholder (_short_tag(topic), e.g. "AI tools for students").
+# The caption below is a full-caption override (see
+# providers/ai/template.py): it is used verbatim instead of the
+# caption built from scenes. Subtitle lines follow the approved
+# full/subtitles.srt breaks; a few are over 42 chars in the YAML
+# (S2/S4/S5/S7/S8 second lines — those lines cannot fit in 2x42
+# without dropping approved words) and the subtitle generator
+# re-splits them to <= 42 chars in the SRT, as it did for M2.
+domain: "students"
+priority: 80
+angle: "5 AI tools for students, Gen-Z Hinglish, whiteboard explainer"
+keywords:
+  - "student"
+  - "students"
+  - "study"
+  - "studying"
+  - "padhai"
+  - "exam"
+  - "exams"
+  - "revision"
+  - "essay"
+  - "essays"
+  - "homework"
+  - "school"
+  - "college"
+  - "class"
+  - "classes"
+  - "assignment"
+  - "assignments"
+  - "notes"
+  - "lecture"
+  - "lectures"
+  - "thesis"
+  - "university"
+  - "academic"
+  - "syllabus"
+  - "curriculum"
+tools:
+  - "ChatGPT"
+  - "Notion AI"
+  - "Grammarly"
+  - "Perplexity"
+  - "Otter"
+hashtags:
+  - "#AITools"
+  - "#Students"
+  - "#StudyTips"
+  - "#StudyWithMe"
+  - "#EdTech"
+# Full-caption override: the approved hand-authored caption, verbatim
+# from output/jobs/m2-animated-ai-tools/full/caption.txt (one line per
+# list item; the provider joins them with newlines + a trailing one).
+caption:
+  - "Students, suno 📚"
+  - "Ghis-ghis ke padhna band, smart padhai on."
+  - "1. ChatGPT — tough concepts, simple words mein"
+  - "2. Notion AI — messy notes se clean study guide"
+  - "3. Grammarly — essay ki mistakes pehle pakdo"
+  - "4. Perplexity — research, direct answer + sources"
+  - "5. Otter — lectures se searchable notes"
+  - "Ye reel save kar lo, next study session ke liye."
+  - "#AITools #Students #StudyTips #StudyWithMe #EdTech"
+caption_ask: "Save this for your next study session."
+scenes:
+  - n: 1
+    bg: "yellow"
+    speaker: "student"
+    spose: "raise"
+    tpose: "nod"
+    sub:
+      - "Bhai, ghis-ghis ke padhna band karo,"
+      - "smart padhai karo!"
+    sub2_at: 1.7
+    est_dur: 3.8
+    demo:
+      template: "hook"
+      params:
+        strike_a: "Ghisna"
+        strike_b: "BAND"
+        big_a: "SMART"
+        big_b: "padhai"
+        on: "ON"
+        tag: "5 AI tools, {tag}"
+  - n: 2
+    bg: "yellow"
+    speaker: "student"
+    spose: "head"
+    tpose: "open"
+    sub:
+      - "Notes ka pahad, deadlines pe deadlines,"
+      - "aur raat 3 baje bhi brain fried — relatable, right?"
+    sub2_at: 2.5
+    est_dur: 5.0
+    demo:
+      template: "stake"
+      params:
+        heading: "Notes ka pahad"
+        alert: "Deadlines!"
+        clock_label: "3:00 baje"
+        fried_label: "brain fried"
+  - n: 3
+    bg: "blue"
+    speaker: "teacher"
+    spose: "lean"
+    tpose: "point"
+    sub:
+      - "Chill. Ye 5 AI tools tumhara kaam"
+      - "kaafi easy kar denge."
+    sub2_at: 2.2
+    est_dur: 4.6
+    demo:
+      template: "promise"
+      params:
+        title: "5 TOOLS"
+        items:
+          - "1 ChatGPT"
+          - "2 Notion AI"
+          - "3 Grammarly"
+          - "4 Perplexity"
+          - "5 Otter"
+  - n: 4
+    bg: "blue"
+    speaker: "teacher"
+    spose: "nod"
+    tpose: "point"
+    tool: "ChatGPT"
+    sub:
+      - "ChatGPT — koi bhi tough concept,"
+      - "step by step, simple words mein samjha deta hai."
+    sub2_at: 2.1
+    est_dur: 4.6
+    demo:
+      template: "chat_steps"
+      params:
+        title: "ChatGPT"
+        question:
+          - "Photosynthesis samjhao,"
+          - "simple mein"
+        steps:
+          - "Step 1"
+          - "Step 2"
+          - "Step 3"
+        plant: true
+  - n: 5
+    bg: "blue"
+    speaker: "teacher"
+    spose: "nod"
+    tpose: "point"
+    tool: "Notion AI"
+    sub:
+      - "Notion AI — tumhare messy, scattered notes"
+      - "ko ek clean study guide mein convert kar deta hai."
+    sub2_at: 2.8
+    est_dur: 6.3
+    demo:
+      template: "messy_clean"
+      params:
+        title: "Notion AI"
+        messy_label: "Messy notes"
+        clean_label: "Clean guide"
+        checklist:
+          - "Notes"
+          - "Summary"
+          - "Revision"
+        ready: "Study guide ready!"
+  - n: 6
+    bg: "blue"
+    speaker: "teacher"
+    spose: "nod"
+    tpose: "point"
+    tool: "Grammarly"
+    sub:
+      - "Grammarly — essay likhte time"
+      - "grammar aur spelling ki tension khatam."
+    sub3: "Submit karne se pehle mistakes catch kar lo."
+    sub3_at: 5.2
+    sub2_at: 3.2
+    est_dur: 7.1
+    demo:
+      template: "corrections"
+      params:
+        title: "Grammarly"
+        wrong:
+          - "My essay is very good."
+          - "I has went to school."
+        correct: "I have gone to school."
+        note: "Mistakes catch kar lo"
+        ready: "Submit-ready!"
+  - n: 7
+    bg: "blue"
+    speaker: "teacher"
+    spose: "nod"
+    tpose: "point"
+    tool: "Perplexity"
+    sub:
+      - "Perplexity — research ke liye ghanton"
+      - "mat bhatko. Direct answer, sources ke saath."
+    sub2_at: 2.5
+    est_dur: 5.5
+    demo:
+      template: "search_sources"
+      params:
+        title: "Perplexity"
+        search_hint: "Question?  Search here"
+        answer:
+          - "Direct answer"
+          - "sources ke saath"
+        note: "No bhatko, direct answer!"
+  - n: 8
+    bg: "blue"
+    speaker: "teacher"
+    spose: "nod"
+    tpose: "point"
+    tool: "Otter"
+    sub:
+      - "Otter — lecture mein likhna bhool jao."
+      - "Poori lecture searchable notes ban jaati hai."
+    sub2_at: 2.7
+    est_dur: 5.9
+    demo:
+      template: "waves_search"
+      params:
+        title: "Otter"
+        listen_label: "Lecture suno..."
+        notes_label: "Notes ban gayi!"
+        note_lines:
+          - "Important points"
+          - "Exam topics"
+          - "Key ideas"
+        search: "Search: lecture topic"
+        highlight: "Searchable notes!"
+  - n: 9
+    bg: "yellow"
+    speaker: "student"
+    spose: "tall"
+    tpose: "open"
+    sub:
+      - "Toh scene simple hai —"
+      - "zyaada hours nahi, better tools chahiye."
+    sub2_at: 2.2
+    est_dur: 4.6
+    demo:
+      template: "payoff"
+      params:
+        heading: "Toh scene simple hai"
+        better_label: "Better tools"
+        tools:
+          - "GPT"
+          - "Notion"
+          - "Gram."
+          - "Perpl."
+          - "Otter"
+  - n: 10
+    bg: "yellow"
+    speaker: "student"
+    spose: "celebrate"
+    tpose: "celebrate"
+    sub:
+      - "Smart padhai, zyaada mehnat nahi."
+      - "Ye reel save kar lo, next study session ke liye."
+    sub2_at: 2.9
+    est_dur: 5.9
+    demo:
+      template: "cta"
+      params:
+        stamp: "SAVE THIS"
+        line1: "Smart padhai,"
+        line2: "zyaada mehnat nahi."
+        tools_line:
+          - "5 tools: ChatGPT, Notion AI,"
+          - "Grammarly, Perplexity, Otter"
+        closing: "Next study session ke liye!"

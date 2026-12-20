@@ -1,0 +1,79 @@
+# Provider selection for Milestone 2.
+# Change a value only when that provider is actually wired up.
+# tts: sarvam is the default — Sarvam AI Bulbul v4 Flash Hinglish
+# (providers/tts/sarvam_tts.py); needs SARVAM_API_KEY. Kokoro was
+# rejected as the default on 2026-12-17 after a listen-test (robotic,
+# flat, no natural tone); it stays available as an optional provider.
+# Portable alternatives (no host CLI needed):
+#   tts: sarvam      — the default (see above): Sarvam AI Bulbul v4 Flash,
+#                      Hinglish male (student) /
+#                      female (teacher) personas; key SARVAM_API_KEY.
+#                      Voices: SARVAM_VOICE_STUDENT / SARVAM_VOICE_TEACHER
+#                      (defaults sunny_enhi_customer / simran_enhi_customer),
+#                      language: SARVAM_LANGUAGE (default hi-IN), model:
+#                      SARVAM_MODEL (default bulbul:v4-flash). v4 personas
+#                      do NOT work on v3 and vice versa.
+#   tts: kokoro      — optional only, NOT the default: Kokoro-82M via
+#                      kokoro-onnx, local, free, offline, commercial-safe
+#                      Hindi male (student) / female (teacher) —
+#                      the unlimited free fallback
+#                      presets; NO key. Needs the kokoro-onnx package
+#                      (pip install kokoro-onnx) and the model files
+#                      kokoro-v1.0.onnx + voices-v1.0.bin in assets/voices/
+#                      (see config/voice.md; the bootstrap downloads both).
+#                      Voices: KOKORO_VOICE_STUDENT / KOKORO_VOICE_TEACHER
+#                      (defaults hm_omega / hf_alpha), lang KOKORO_LANG
+#                      (default hi).
+#   tts: muse_hinglish — Hinglish narration via the host Muse TTS CLI
+#                      (providers/tts/muse_tts.py). Only works on the Muse
+#                      host (the CLI lives at /opt/hatch/bin/tts); on any
+#                      other machine it fails loudly instead of silently
+#                      degrading. Piper remains the fallback: set
+#                      tts: piper on a machine with no Kokoro models and
+#                      no Muse TTS CLI.
+#   tts: elevenlabs — ElevenLabs, British English male (student) /
+#                      female (teacher) presets; key ELEVENLABS_API_KEY.
+#                      Voices: ELEVENLABS_VOICE_STUDENT /
+#                      ELEVENLABS_VOICE_TEACHER, model: ELEVENLABS_MODEL_ID.
+#                      PAID fallback only: the ElevenLabs Free plan is
+#                      non-commercial (no commercial licence, attribution
+#                      required, and audio made on Free stays
+#                      non-commercial even after upgrading) — never use
+#                      Free audio in a published Reel.
+# All TTS providers apply the config/pronunciation.json respellings to
+# the spoken text (subtitles/scripts are never changed).
+tts: sarvam
+video: local_stock
+# music: none (default — voice only) or local_bgm: an optional local
+# royalty-free track from assets/music/ (see music_track), looped to
+# the voiceover length, faded out over the last 1.5 s and mixed at
+# -28 dB underneath the voiceover (providers/music/local_bgm.py).
+music: none
+# music_track: filename under assets/music/ (e.g. "calm-piano.mp3"), or
+# empty to use the first .mp3/.wav found there. Ignored when music: none.
+music_track:
+publisher: instagram_login
+hashtag_cap: 5
+# M7 (WS-A) additions — every category keeps a free/local default.
+# ai: template = deterministic local storyboard generation (no paid LLM);
+#     host_agent = the host agent authors the storyboard (M1-M6 behaviour).
+ai: template
+# video_renderer: animated (default) or stock — alternative
+# implementations of one video interface (providers/video/base.py).
+video_renderer: animated
+# visual_style: whiteboard (locked default) or sunset (config/styles/).
+visual_style: whiteboard
+# storage: b2 (private bucket + authorized URL, M3) or local
+# (local-filesystem/public-URL provider; needs storage_public_base_url
+# and storage_root_dir when selected).
+storage: b2
+storage_public_base_url:
+storage_root_dir:
+# M7 run options (read by scripts/run_job.py _run_options; the frozen
+# run_job() signature takes no options, so these travel via config):
+# resume: true = resume from the last completed checkpoint.
+# qc_auto_correct: false = disable QC auto-correction.
+# state_db: path to the state DB (default state/jobs.sqlite).
+resume: false
+qc_auto_correct: true
+state_db:

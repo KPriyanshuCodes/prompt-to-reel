@@ -1,0 +1,12 @@
+# Runtime dependencies, pinned exactly (==) so every install is
+# reproducible. Only packages the code actually imports are listed.
+# Kokoro (the free offline fallback voice) is installed separately by
+# the bootstrap scripts (kokoro-onnx==0.6.1 + model files), and
+# piper-tts is an optional manual fallback (pip install piper-tts).
+# static-ffmpeg is the zero-touch ffmpeg/ffprobe fallback (MIT):
+# scripts/media_bins.py resolves system ffmpeg first, then
+# .tools/ffmpeg/, then this package. doctor.py only probes it — it
+# never triggers a download.
+static-ffmpeg==3.0
+requests==2.34.2
+Pillow==13.0.0

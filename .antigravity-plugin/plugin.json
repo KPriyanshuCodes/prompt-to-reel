@@ -1,0 +1,26 @@
+{
+    "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+    "author": {
+        "name": "Priyanshu"
+    },
+    "description": "Approval-first Reel generation: topic to animated Reel with voiceover and QC, in English, Hindi, or Hinglish.",
+    "displayName": "Prompt2Reel",
+    "homepage": "https://github.com/KPriyanshuCodes/prompt-to-reel",
+    "keywords": [
+        "instagram",
+        "reels",
+        "automation",
+        "hinglish",
+        "video"
+    ],
+    "license": "MIT",
+    "logo": "assets/logo.svg",
+    "name": "reel-automation",
+    "repository": "https://github.com/KPriyanshuCodes/prompt-to-reel",
+    "suggestedPrompts": [
+        "Create an animated Reel about 5 AI tools for students",
+        "Run a readiness check on this project before generating a Reel",
+        "Write a Reel script with three hooks and score it before recording"
+    ],
+    "version": "0.7.0"
+}

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 560" width="300" height="560">
+<!-- ORIGINAL character: Student. Front-facing, neutral pose, arm down.
+     Reusable for all 10 scenes of m2-animated-ai-tools. Colours match
+     render_pilot.py. Do NOT copy the reference character exactly:
+     side-part hair with a small tuft, round face, red hoodie, blue jeans. -->
+<rect x="0" y="0" width="300" height="560" fill="none"/>
+<!-- legs / shoes -->
+<rect x="95" y="460" width="45" height="80" rx="14" fill="#2E5CA8" stroke="#141414" stroke-width="5"/>
+<rect x="155" y="460" width="45" height="80" rx="14" fill="#2E5CA8" stroke="#141414" stroke-width="5"/>
+<ellipse cx="118" cy="545" rx="32" ry="12" fill="#343434" stroke="#141414" stroke-width="4"/>
+<ellipse cx="182" cy="545" rx="32" ry="12" fill="#343434" stroke="#141414" stroke-width="4"/>
+<!-- hoodie body + hood -->
+<rect x="45" y="230" width="210" height="240" rx="45" fill="#E8442E" stroke="#141414" stroke-width="6"/>
+<ellipse cx="150" cy="245" rx="75" ry="35" fill="#C63424" stroke="#141414" stroke-width="5"/>
+<rect x="85" y="360" width="130" height="65" rx="14" fill="#C63424" stroke="#141414" stroke-width="4"/>
+<line x1="132" y1="250" x2="128" y2="320" stroke="#FFFFFF" stroke-width="6"/>
+<line x1="168" y1="250" x2="172" y2="320" stroke="#FFFFFF" stroke-width="6"/>
+<circle cx="128" cy="326" r="6" fill="#FFFFFF" stroke="#141414" stroke-width="3"/>
+<circle cx="172" cy="326" r="6" fill="#FFFFFF" stroke="#141414" stroke-width="3"/>
+<!-- arms (down) -->
+<line x1="60" y1="260" x2="30" y2="420" stroke="#141414" stroke-width="42" stroke-linecap="round"/>
+<line x1="60" y1="260" x2="30" y2="420" stroke="#E8442E" stroke-width="34" stroke-linecap="round"/>
+<line x1="240" y1="260" x2="270" y2="420" stroke="#141414" stroke-width="42" stroke-linecap="round"/>
+<line x1="240" y1="260" x2="270" y2="420" stroke="#E8442E" stroke-width="34" stroke-linecap="round"/>
+<circle cx="30" cy="425" r="18" fill="#F2C49B" stroke="#141414" stroke-width="4"/>
+<circle cx="270" cy="425" r="18" fill="#F2C49B" stroke="#141414" stroke-width="4"/>
+<!-- head -->
+<circle cx="150" cy="150" r="82" fill="#F2C49B" stroke="#141414" stroke-width="6"/>
+<path d="M 68 140 A 82 82 0 0 1 232 140 L 232 110 Q 150 55 68 110 Z" fill="#141414"/>
+<path d="M 120 78 L 148 45 L 172 80 Z" fill="#141414"/>
+<circle cx="70" cy="150" r="12" fill="#F2C49B" stroke="#141414" stroke-width="4"/>
+<circle cx="230" cy="150" r="12" fill="#F2C49B" stroke="#141414" stroke-width="4"/>
+<circle cx="92" cy="180" r="14" fill="#F49696"/>
+<circle cx="208" cy="180" r="14" fill="#F49696"/>
+<ellipse cx="122" cy="140" rx="20" ry="22" fill="#FFFFFF" stroke="#141414" stroke-width="4"/>
+<ellipse cx="178" cy="140" rx="20" ry="22" fill="#FFFFFF" stroke="#141414" stroke-width="4"/>
+<circle cx="122" cy="142" r="9" fill="#141414"/>
+<circle cx="178" cy="142" r="9" fill="#141414"/>
+<line x1="100" y1="112" x2="142" y2="106" stroke="#141414" stroke-width="6"/>
+<line x1="158" y1="106" x2="200" y2="112" stroke="#141414" stroke-width="6"/>
+<path d="M 128 195 Q 150 215 172 195" fill="none" stroke="#141414" stroke-width="6" stroke-linecap="round"/>
+</svg>

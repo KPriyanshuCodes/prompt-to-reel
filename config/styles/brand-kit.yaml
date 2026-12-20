@@ -1,0 +1,25 @@
+# Brand kit (M7, WS-A, §2.4) — applied per user (Product A).
+# Mirrors config/brand.yaml (the account defaults);
+# the style system reads this file so a brand change is data, not code.
+name: "Your Name"
+handle: "@example-account"
+colors:
+  primary: "#111827"
+  accent: "#F59E0B"
+  text: "#FFFFFF"
+fonts:
+  title: "DejaVuSans-Bold"
+  body: "DejaVuSans"
+  hand: "Caveat-Bold"
+  hand2: "PatrickHand"
+cover:
+  title_size: 96
+  subtitle_size: 48
+caption:
+  cta: "Save this for your next study session."
+hashtags:
+  - "#AITools"
+  - "#Students"
+  - "#StudyTips"
+  - "#StudyWithMe"
+  - "#EdTech"
